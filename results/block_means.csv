@@ -1,0 +1,3 @@
+test,blocks,rmse,mae,bias,r2
+Unseen blocks,68,1.554,1.163,0.431,0.722
+New region,43,3.395,2.939,-1.004,0.423

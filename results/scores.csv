@@ -1,0 +1,18 @@
+test,model,n,rmse,mae,bias,r2,rmse_low,rmse_high,r2_low,r2_high
+Random footprints,Mean height,58096,6.13,4.81,-0.0,-0.0,5.878,6.357,-0.015,-0.0
+Random footprints,Ridge regression,58096,4.957,3.859,0.0,0.346,4.758,5.137,0.316,0.373
+Random footprints,Support vector machine,58096,4.75,3.653,-0.158,0.399,4.57,4.913,0.371,0.424
+Random footprints,Random forest,58096,4.677,3.61,0.015,0.418,4.501,4.843,0.39,0.443
+Random footprints,Gradient boosting,58096,4.653,3.587,-0.004,0.424,4.482,4.815,0.394,0.45
+Unseen blocks,Mean height,58096,6.156,4.836,-0.021,-0.009,5.905,6.386,-0.025,-0.005
+Unseen blocks,Ridge regression,58096,5.021,3.915,-0.026,0.329,4.809,5.221,0.293,0.361
+Unseen blocks,Support vector machine,58096,4.839,3.733,-0.262,0.377,4.657,5.003,0.348,0.403
+Unseen blocks,Random forest,58096,4.815,3.733,-0.067,0.383,4.628,4.99,0.354,0.411
+Unseen blocks,Gradient boosting,58096,4.794,3.713,-0.091,0.388,4.615,4.964,0.359,0.415
+Unseen blocks,ETH Zurich 2020 map,42465,7.768,6.107,-0.343,-0.577,7.302,8.328,-0.862,-0.352
+New region,Mean height,37925,9.325,7.021,-2.973,-0.113,8.214,10.398,-0.219,-0.035
+New region,Ridge regression,37925,7.568,5.662,-1.717,0.267,6.862,8.304,0.214,0.312
+New region,Support vector machine,37925,8.633,6.544,-3.704,0.046,7.769,9.502,-0.055,0.141
+New region,Random forest,37925,8.078,6.151,-2.898,0.165,7.267,8.895,0.089,0.239
+New region,Gradient boosting,37925,7.772,5.958,-2.287,0.227,7.099,8.497,0.147,0.299
+New region,ETH Zurich 2020 map,37582,7.074,5.319,0.503,0.355,6.514,7.614,0.294,0.406

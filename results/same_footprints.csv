@@ -1,0 +1,5 @@
+test,map,n,zero_share,rmse,mae,bias,r2
+Unseen blocks,This model,42465,0.269,4.778,3.702,-0.161,0.403
+Unseen blocks,ETH Zurich 2020 map,42465,0.269,7.768,6.107,-0.343,-0.577
+New region,This model,37582,0.004,7.768,5.953,-2.31,0.222
+New region,ETH Zurich 2020 map,37582,0.004,7.074,5.319,0.503,0.355

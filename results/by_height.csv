@@ -1,0 +1,15 @@
+class,n,bias,rmse,test
+0 to 5,2493,6.469,7.093,Unseen blocks
+5 to 10,7446,4.75,5.731,Unseen blocks
+10 to 15,15394,1.838,3.612,Unseen blocks
+15 to 20,19085,-0.848,3.118,Unseen blocks
+20 to 25,9981,-3.843,4.965,Unseen blocks
+25 to 30,2883,-7.145,7.931,Unseen blocks
+30 to 60,814,-12.199,13.649,Unseen blocks
+0 to 5,1710,8.085,8.88,New region
+5 to 10,4053,5.73,7.118,New region
+10 to 15,7073,1.561,4.539,New region
+15 to 20,10105,-1.831,4.695,New region
+20 to 25,6996,-4.509,6.531,New region
+25 to 30,3928,-7.215,8.709,New region
+30 to 60,4060,-13.902,15.581,New region
