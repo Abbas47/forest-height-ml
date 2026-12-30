@@ -119,7 +119,7 @@ build an equivalent request, but the download part of that script has not been r
 
 ## Provenance
 
-This repository began in 2022 as three regression notebooks. This version was rebuilt with AI assistance.
+This repository began in 2022 as three regression notebooks. I rebuilt it in 2026.
 
 ## License
 
